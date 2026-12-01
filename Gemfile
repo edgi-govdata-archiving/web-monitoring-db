@@ -24,7 +24,7 @@ gem 'uglifier', '>= 1.3.0'
 gem 'oj', '~> 3.17'
 gem 'pundit', '~> 2.5.2'
 gem 'google-apis-sheets_v4'
-gem 'addressable', '~> 2.9'
+gem 'addressable', '~> 2.10'
 
 # Workers/Queuing
 gem 'good_job', '~> 4.22'
