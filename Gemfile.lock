@@ -205,7 +205,7 @@ GEM
       reline (>= 0.4.2)
     jmespath (1.6.2)
     json (3.2.0)
-    jwt (3.3.0)
+    jwt (3.3.1)
       base64
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
