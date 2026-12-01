@@ -30,7 +30,7 @@ gem 'addressable', '~> 2.10'
 gem 'good_job', '~> 4.24'
 
 # Caching
-gem 'redis', '~> 6.0'
+gem 'redis', '~> 6.1'
 gem 'hiredis'
 
 # Monitoring & Telemetry
