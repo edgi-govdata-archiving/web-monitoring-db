@@ -38,7 +38,7 @@ gem 'sentry-ruby', '~> 7.1.0'
 gem 'sentry-rails', '~> 7.1.0'
 
 # We don't make direct use of this; it's really here to suppress a warning about upcoming changes to bundled gems.
-gem 'pstore', '~> 0.2.1'
+gem 'pstore', '~> 0.3.0'
 
 # See https://github.com/rails/execjs#readme for more supported runtimes
 # gem 'therubyracer', platforms: :ruby
