@@ -7,7 +7,7 @@ end
 
 ruby file: '.ruby-version'
 
-gem 'aws-sdk-s3', '~> 1.245'
+gem 'aws-sdk-s3', '~> 1.250'
 gem 'concurrent-ruby', '~> 1.3'
 gem 'devise'
 gem 'httparty'
