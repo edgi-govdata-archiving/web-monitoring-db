@@ -206,7 +206,7 @@ GEM
       reline (>= 0.4.2)
     jmespath (1.7.0)
     json (3.3.2)
-    jwt (3.3.1)
+    jwt (3.5.0)
       base64
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
@@ -484,7 +484,7 @@ DEPENDENCIES
   google-apis-sheets_v4
   hiredis
   httparty
-  jwt (~> 3.3)
+  jwt (~> 3.5)
   listen (~> 3.10)
   minitest-mock
   oj (~> 3.17)
